@@ -1,0 +1,55 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@layer base {
+  :root {
+    --font-display: var(--font-jakarta), system-ui, sans-serif;
+    --font-sans: var(--font-dm-sans), system-ui, sans-serif;
+    --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+  }
+
+  html {
+    scroll-behavior: auto;
+    background-color: #f4f8fa;
+    color: #0f242c;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #f4f8fa;
+    color: #0f242c;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Smooth focus rings for keyboard accessibility */
+:focus-visible {
+  outline: 2px solid #0e6273;
+  outline-offset: 2px;
+}
+
+/* Organic subtle teal wave surface inspired by clinical reference */
+.hero-teal-surface {
+  background:
+    radial-gradient(1100px 540px at 88% -8%, rgba(45, 168, 189, 0.28) 0%, rgba(19, 116, 135, 0) 62%),
+    radial-gradient(760px 420px at 8% 105%, rgba(7, 56, 67, 0.48) 0%, rgba(11, 82, 97, 0) 60%),
+    linear-gradient(135deg, #094b59 0%, #0e6273 48%, #157a8e 100%);
+}
+
+.ticket-wave-surface {
+  background:
+    radial-gradient(420px 180px at 90% 0%, rgba(42, 165, 186, 0.22) 0%, rgba(14, 98, 115, 0) 70%),
+    linear-gradient(135deg, #0b5362 0%, #127185 100%);
+}

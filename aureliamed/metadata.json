@@ -1,0 +1,8 @@
+{
+  "name": "AureliaMed",
+  "description": "Modern digital hospital clinic directory, specialist appointment booking, and live queue pass portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
